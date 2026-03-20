@@ -1,0 +1,14 @@
+# Personal documents
+*.pdf
+
+# macOS metadata
+.DS_Store
+._.DS_Store
+._*
+
+# Tableau temp/lock files
+~*.twbr
+*.twbr
+
+# Excel temp files
+~$*
